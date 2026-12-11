@@ -1,8 +1,6 @@
 /**
  * Manifest simplified interfaces.
  * Used to collect names of custom app templates declared in manifest.
- * Built based on types defined here
- * https://github.tools.sap/ux/sap.fe/blob/main/packages/sap.fe.core/src/sap/fe/core/converters/ManifestSettings.ts
  */
 
 interface ManifestHeaderFacet {

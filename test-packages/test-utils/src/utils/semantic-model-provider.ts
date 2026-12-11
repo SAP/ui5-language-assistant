@@ -20,7 +20,7 @@ const MODEL_CACHE: Record<TestModelVersion, UI5SemanticModel> =
   Object.create(null);
 
 const fixes: Record<TestModelVersion, TypeNameFix> = {
-  "1.120.48": {
+  "1.120.53": {
     array: "any[]",
     Array: "any[]",
     bloolean: undefined,
@@ -329,7 +329,7 @@ type LibraryFix = (content: Json) => void;
 
 // Library version -> library name -> fix function
 const libraryFixes: Record<TestModelVersion, Record<string, LibraryFix[]>> = {
-  "1.120.48": {
+  "1.120.53": {
     "sap.ui.mdc": [
       (content: Json): void => {
         forEach(get(content, "symbols"), (symbol) => {
